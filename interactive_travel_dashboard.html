@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive Travel Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Tailwind / main CSS -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-100">
+  <!-- Page Wrapper -->
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Bar -->
+    <header class="w-full border-b border-slate-800 bg-slate-900/80 backdrop-blur">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-500 text-white font-bold">
+            TA
+          </span>
+          <div>
+            <h1 class="text-lg font-semibold leading-tight">Travel Assistant Dashboard</h1>
+            <p class="text-xs text-slate-400">Plan, book, and stay safe on your trips</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span class="hidden sm:inline text-xs text-slate-400">
+            Welcome, Traveler
+          </span>
+          <button
+            class="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-indigo-500 hover:text-indigo-300 transition">
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            Online
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <div class="max-w-6xl mx-auto px-4 py-6 space-y-6">
+
+        <!-- Map + Quick Stats -->
+        <section class="grid gap-4 md:grid-cols-3">
+          <div class="md:col-span-2 rounded-2xl bg-slate-800/70 border border-slate-700/60 p-4">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="text-sm font-semibold text-slate-100">
+                Interactive Map
+              </h2>
+              <span class="text-[11px] px-2 py-0.5 rounded-full bg-slate-900/70 text-slate-400 border border-slate-700">
+                Loading interactive map...
+              </span>
+            </div>
+            <div
+              class="h-56 md:h-64 rounded-xl border border-dashed border-slate-700/80 bg-slate-900/60 flex items-center justify-center text-xs text-slate-500">
+              Map placeholder – plug in Map API here
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-3">
+              <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                Trip Overview
+              </h3>
+              <div class="space-y-2 text-xs text-slate-300">
+                <p>Upcoming trips: <span class="font-semibold text-emerald-400">2</span></p>
+                <p>Saved places: <span class="font-semibold text-indigo-400">8</span></p>
+                <p>Active bookings: <span class="font-semibold text-amber-300">3</span></p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-3">
+              <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                Quick Actions
+              </h3>
+              <div class="grid grid-cols-2 gap-2 text-xs">
+                <button
+                  class="rounded-lg bg-indigo-600/90 hover:bg-indigo-500 text-white px-2 py-2 text-left transition">
+                  New Trip
+                </button>
+                <button
+                  class="rounded-lg bg-slate-900/80 hover:bg-slate-800 text-slate-100 border border-slate-700 px-2 py-2 text-left text-[11px] transition">
+                  View Bookings
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured Destinations -->
+        <section class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-slate-100">Featured Destinations</h2>
+            <span class="text-[11px] text-slate-500">Discover amazing places across India</span>
+          </div>
+          <div class="grid gap-4 md:grid-cols-3">
+            <!-- Goa -->
+            <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-semibold">Goa</h3>
+                <span class="text-[11px] rounded-full bg-emerald-500/10 text-emerald-300 px-2 py-0.5 border border-emerald-500/40">
+                  Beaches
+                </span>
+              </div>
+              <p class="text-xs text-slate-400">
+                Pristine beaches, nightlife, and coastal architecture for a perfect holiday.
+              </p>
+              <button
+                class="mt-2 inline-flex items-center justify-center rounded-lg bg-slate-900/80 hover:bg-slate-800 text-[11px] text-slate-100 border border-slate-700 px-2 py-1.5 transition">
+                View details
+              </button>
+            </article>
+
+            <!-- Agra -->
+            <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-semibold">Agra</h3>
+                <span class="text-[11px] rounded-full bg-amber-500/10 text-amber-300 px-2 py-0.5 border border-amber-500/40">
+                  Heritage
+                </span>
+              </div>
+              <p class="text-xs text-slate-400">
+                Home of the Taj Mahal and rich Mughal history and architecture.
+              </p>
+              <button
+                class="mt-2 inline-flex items-center justify-center rounded-lg bg-slate-900/80 hover:bg-slate-800 text-[11px] text-slate-100 border border-slate-700 px-2 py-1.5 transition">
+                View details
+              </button>
+            </article>
+
+            <!-- Ladakh -->
+            <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-semibold">Ladakh</h3>
+                <span class="text-[11px] rounded-full bg-sky-500/10 text-sky-300 px-2 py-0.5 border border-sky-500/40">
+                  Adventure
+                </span>
+              </div>
+              <p class="text-xs text-slate-400">
+                High-altitude landscapes, monasteries, and lakes for adventure seekers.
+              </p>
+              <button
+                class="mt-2 inline-flex items-center justify-center rounded-lg bg-slate-900/80 hover:bg-slate-800 text-[11px] text-slate-100 border border-slate-700 px-2 py-1.5 transition">
+                View details
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <!-- Services + Emergency + Currency -->
+        <section class="grid gap-4 lg:grid-cols-4">
+          <!-- Travel Services -->
+          <div class="lg:col-span-2 space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-sm font-semibold text-slate-100">Travel Services</h2>
+              <span class="text-[11px] text-slate-500">Everything you need for your trip</span>
+            </div>
+
+            <div class="grid gap-3 sm:grid-cols-2">
+              <!-- Hotel Booking -->
+              <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+                <h3 class="text-sm font-semibold">Hotel Booking</h3>
+                <p class="text-xs text-slate-400">
+                  Find and book hotels with smart filters and instant confirmation.
+                </p>
+                <button
+                  class="mt-2 inline-flex items-center justify-center rounded-lg bg-indigo-600/90 hover:bg-indigo-500 text-[11px] text-white px-2.5 py-1.5 transition">
+                  Open hotel booking
+                </button>
+              </article>
+
+              <!-- Nearby Places -->
+              <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+                <h3 class="text-sm font-semibold">Nearby Places</h3>
+                <p class="text-xs text-slate-400">
+                  Discover temples, adventure zones, and beaches around you.
+                </p>
+                <button
+                  class="mt-2 inline-flex items-center justify-center rounded-lg bg-slate-900/80 hover:bg-slate-800 text-[11px] text-slate-100 border border-slate-700 px-2.5 py-1.5 transition">
+                  Explore nearby places
+                </button>
+              </article>
+
+              <!-- AI Trip Planner -->
+              <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+                <h3 class="text-sm font-semibold">AI Trip Planner</h3>
+                <p class="text-xs text-slate-400">
+                  Get day-by-day travel plans customized to your interests.
+                </p>
+                <button
+                  class="mt-2 inline-flex items-center justify-center rounded-lg bg-violet-600/90 hover:bg-violet-500 text-[11px] text-white px-2.5 py-1.5 transition">
+                  Plan with AI
+                </button>
+              </article>
+
+              <!-- Ride Booking -->
+              <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-2">
+                <h3 class="text-sm font-semibold">Ride Booking</h3>
+                <p class="text-xs text-slate-400">
+                  Book reliable cabs and local transport for your journeys.
+                </p>
+                <button
+                  class="mt-2 inline-flex items-center justify-center rounded-lg bg-slate-900/80 hover:bg-slate-800 text-[11px] text-slate-100 border border-slate-700 px-2.5 py-1.5 transition">
+                  Book a ride
+                </button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Emergency Alert -->
+          <div class="space-y-3">
+            <h2 class="text-sm font-semibold text-slate-100">Emergency Alert</h2>
+            <article class="rounded-2xl bg-red-900/40 border border-red-500/50 p-4 space-y-3">
+              <p class="text-xs text-red-100/90">
+                Quickly share your live location and emergency message with saved contacts.
+              </p>
+
+              <button
+                id="emergencyAlertBtn"
+                class="w-full rounded-xl bg-red-600 hover:bg-red-500 text-sm font-semibold text-white py-2.5 shadow-lg shadow-red-900/40 transition">
+                SEND EMERGENCY ALERT
+              </button>
+
+              <p id="emergencyStatus" class="text-[11px] text-red-100/80">
+                Status: Ready
+              </p>
+
+              <div class="border-t border-red-500/40 pt-2 space-y-1">
+                <p class="text-[11px] font-semibold text-red-100/90">Quick numbers</p>
+                <ul class="space-y-1 text-[11px] text-red-50/90">
+                  <li>• India – 112 (Emergency)</li>
+                  <li>• Police – 100</li>
+                  <li>• Ambulance – 108</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Currency Converter -->
+          <div class="space-y-3">
+            <h2 class="text-sm font-semibold text-slate-100">Currency Converter</h2>
+            <article class="rounded-2xl bg-slate-800/70 border border-slate-700/70 p-4 space-y-3">
+              <p class="text-[11px] text-slate-400">
+                Convert from Indian Rupee (INR) to popular currencies using offline demo rates.
+              </p>
+
+              <div class="space-y-2 text-xs">
+                <label class="block text-slate-300 mb-1" for="inrAmount">
+                  Amount in INR
+                </label>
+                <input
+                  id="inrAmount"
+                  type="number"
+                  min="0"
+                  placeholder="Enter amount"
+                  class="w-full rounded-lg bg-slate-900/80 border border-slate-700 px-2 py-1.5 text-xs text-slate-100 focus:outline-none focus:ring-1 focus:ring-indigo-500" />
+              </div>
+
+              <div class="space-y-2 text-xs">
+                <label class="block text-slate-300 mb-1" for="targetCurrency">
+                  Convert to
+                </label>
+                <select
+                  id="targetCurrency"
+                  class="w-full rounded-lg bg-slate-900/80 border border-slate-700 px-2 py-1.5 text-xs text-slate-100 focus:outline-none focus:ring-1 focus:ring-indigo-500">
+                  <option value="USD">USD – US Dollar</option>
+                  <option value="EUR">EUR – Euro</option>
+                  <option value="GBP">GBP – British Pound</option>
+                  <option value="AED">AED – UAE Dirham</option>
+                  <option value="JPY">JPY – Japanese Yen</option>
+                </select>
+              </div>
+
+              <button
+                id="convertBtn"
+                class="w-full rounded-lg bg-indigo-600/90 hover:bg-indigo-500 text-xs font-semibold text-white py-2 transition">
+                Convert
+              </button>
+
+              <div class="mt-2 text-xs">
+                <p class="text-slate-400">Converted amount:</p>
+                <p id="convertedAmount" class="text-sm font-semibold text-indigo-300 mt-0.5">
+                  —
+                </p>
+                <p class="mt-1 text-[10px] text-slate-500">
+                  Note: Demo static rates for UI only. Plug in real FX API for production.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS for Emergency Alert & Currency Converter -->
+  <script>
+    // Emergency Alert – simple demo
+    const emergencyBtn = document.getElementById('emergencyAlertBtn');
+    const emergencyStatus = document.getElementById('emergencyStatus');
+
+    if (emergencyBtn && emergencyStatus) {
+      emergencyBtn.addEventListener('click', () => {
+        emergencyStatus.textContent = 'Status: Sending alert with your approximate location...';
+        emergencyStatus.classList.remove('text-red-100/80');
+        emergencyStatus.classList.add('text-yellow-100');
+
+        setTimeout(() => {
+          emergencyStatus.textContent = 'Status: Alert sent to your saved emergency contacts (demo).';
+          emergencyStatus.classList.remove('text-yellow-100');
+          emergencyStatus.classList.add('text-emerald-200');
+        }, 1500);
+      });
+    }
+
+    // Currency Converter – offline sample rates
+    const convertBtn = document.getElementById('convertBtn');
+    const inrAmountInput = document.getElementById('inrAmount');
+    const targetCurrencySelect = document.getElementById('targetCurrency');
+    const convertedAmountEl = document.getElementById('convertedAmount');
+
+    const rates = {
+      USD: 0.012,
+      EUR: 0.011,
+      GBP: 0.0095,
+      AED: 0.044,
+      JPY: 1.7
+    };
+
+    if (convertBtn && inrAmountInput && targetCurrencySelect && convertedAmountEl) {
+      convertBtn.addEventListener('click', () => {
+        const amountInr = parseFloat(inrAmountInput.value);
+        const target = targetCurrencySelect.value;
+
+        if (isNaN(amountInr) || amountInr < 0) {
+          convertedAmountEl.textContent = 'Enter a valid INR amount';
+          convertedAmountEl.classList.remove('text-indigo-300');
+          convertedAmountEl.classList.add('text-red-300');
+          return;
+        }
+
+        const rate = rates[target];
+        const converted = amountInr * rate;
+        convertedAmountEl.textContent = `${converted.toFixed(2)} ${target}`;
+        convertedAmountEl.classList.remove('text-red-300');
+        convertedAmountEl.classList.add('text-indigo-300');
+      });
+    }
+  </script>
+</body>
+</html>
